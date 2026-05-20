@@ -3,6 +3,7 @@ const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").mat
 if (!prefersReduced) {
   const revealTargets = document.querySelectorAll(
     ".hero-shell, .section, .page-hero, .feature-card, .contact-card, .story-card, .profile-frame, .final-cta, .compact-proof"
+      + ", .snapshot-card"
   );
   revealTargets.forEach((el) => el.classList.add("reveal"));
 
