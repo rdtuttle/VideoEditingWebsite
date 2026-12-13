@@ -10,85 +10,63 @@
       href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=dec13" />
   </head>
   <body>
-    <div class="site-noise" aria-hidden="true"></div>
     <header class="site-header">
       <a class="logo" href="index.html">Russ Edits</a>
       <nav class="nav">
         <a href="index.html">Home</a>
         <a href="about.html">About</a>
-        <a href="ai-videos.html" class="active">AI Videos</a>
+        <a href="ai-videos.html" class="active" aria-current="page">AI Videos</a>
         <a href="contact.html">Contact</a>
-        <a href="https://vimeo.com/russtuttle" target="_blank" rel="noreferrer">Portfolio</a>
+        <a href="https://vimeo.com/russtuttle" target="_blank" rel="noreferrer">Vimeo ↗</a>
       </nav>
     </header>
 
     <main class="page">
       <section class="page-hero">
         <p class="eyebrow">AI Videos</p>
-        <h1>AI video, cinematic tests, and visual experiments.</h1>
-        <p class="lead lead-wide">
-          A growing collection of AI-led projects, short films, and visual experiments.
-        </p>
+        <h1>AI video &amp; motion graphics.</h1>
       </section>
 
-      <section class="section featured-work">
-        <div class="section-heading section-heading-row">
-          <div>
-            <p class="eyebrow">Featured projects</p>
-            <h2>Motion graphics explainers</h2>
-          </div>
-          <p class="section-copy">A quick look at recent AI-led films and experimental visual work.</p>
-        </div>
+      <section class="featured-work" aria-label="Selected projects">
         <div class="video-grid video-grid-ai">
           <article class="video-card ai-featured">
             <div class="video-embed">
-              <iframe
-                src="https://player.vimeo.com/video/1254961317?autoplay=0&title=0&byline=0&portrait=0"
-                title="VOX Motion Graphics Explainer Video"
-                frameborder="0"
-                allow="autoplay; fullscreen; picture-in-picture"
-                allowfullscreen
-              ></iframe>
+              <a class="preview" href="https://vimeo.com/1254961317" aria-label="Play VOX motion graphics explainer">
+                <img src="assets/poster-1254961317.jpg" alt="" />
+              </a>
             </div>
+            <h2>VOX motion graphics explainer</h2>
           </article>
           <article class="video-card">
             <div class="video-embed">
-              <iframe
-                src="https://player.vimeo.com/video/1254961605?autoplay=0&title=0&byline=0&portrait=0"
-                title="App Explainer Motion Graphics Vertical"
-                frameborder="0"
-                allow="autoplay; fullscreen; picture-in-picture"
-                allowfullscreen
-              ></iframe>
+              <a class="preview" href="https://vimeo.com/1254961605" aria-label="Play App explainer">
+                <img src="assets/poster-1254961605.jpg" alt="" />
+              </a>
             </div>
+            <h2>Vertical app explainer</h2>
           </article>
           <article class="video-card">
             <div class="video-embed">
-              <iframe
-                src="https://player.vimeo.com/video/1193828859?autoplay=0&title=0&byline=0&portrait=0"
-                title="Vimeo video 1193828859"
-                frameborder="0"
-                allow="autoplay; fullscreen; picture-in-picture"
-                allowfullscreen
-              ></iframe>
+              <a class="preview" href="https://vimeo.com/1193828859" aria-label="Play AI viral trends">
+                <img src="assets/poster-1193828859.jpg" alt="" />
+              </a>
             </div>
+            <h2>AI viral trends</h2>
           </article>
           <article class="video-card">
             <div class="video-embed">
-              <iframe
-                src="https://player.vimeo.com/video/1193829507?autoplay=0&title=0&byline=0&portrait=0"
-                title="Vimeo video 1193829507"
-                frameborder="0"
-                allow="autoplay; fullscreen; picture-in-picture"
-                allowfullscreen
-              ></iframe>
+              <a class="preview" href="https://vimeo.com/1193829507" aria-label="Play AI-assisted short">
+                <img src="assets/poster-1193829507.jpg" alt="" />
+              </a>
             </div>
+            <h2>AI-assisted short</h2>
           </article>
         </div>
       </section>
+      <div class="final-cta"><h2>Have a project in mind?</h2><a class="btn btn-primary" href="contact.html">Contact me</a></div>
     </main>
 
     <footer class="footer">
@@ -101,6 +79,6 @@
       </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=dec13"></script>
   </body>
 </html>
